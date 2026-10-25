@@ -2,7 +2,7 @@
 
 **Free. Independent. Reproducible.**
 
-FIR is a small, independent Unix-like operating system. Declarative, reproducible
+FIR is a small, independent Linux Distribution. Declarative, reliable
 package management inspired by [Nix](https://nixos.org); minimal by default,
 opinionated on purpose. Free software under the GNU GPLv3.
 
@@ -23,8 +23,7 @@ opinionated on purpose. Free software under the GNU GPLv3.
   GPL-3.0-or-later.
 - **Independent** — built by its own contributors. No company and no parent
   distribution decides where it goes.
-- **Reproducible** — same inputs, same outputs, bit for bit. Anyone can rebuild
-  it from source and verify the result.
+- **Reliable** — Stable or Rolling is the users choice, rollbacks included.
 
 ## Status
 
