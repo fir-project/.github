@@ -1,36 +1,20 @@
 # FIR
 
-**Free. Independent. Reproducible.**
+**An independent Unix-like system.**
 
-FIR is a small, independent Linux Distribution. Declarative, reliable
-package management inspired by [Nix](https://nixos.org); minimal by default,
-opinionated on purpose. Free software under the GNU GPLv3.
+FIR is a small, opinionated operating system built around simple software, declarative configuration and user control.
 
-**Website:** [firproject.org](https://firproject.org)
+### Principles
+- **Free:** Open-source software under GPL-3.0-or-later.
+- **Independent:** Its own direction, design and development.
+- **Reproducible:** Explicit configuration and build inputs.
+- **Simple:** Small components, straightforward interfaces and minimal abstraction.
 
-## Repositories
+### Status
+FIR is currently in pre-alpha. Core components are under development, and there is no installable release yet.
 
-| Repository | What it is |
-|---|---|
-| [fern](https://github.com/fir-project/fern) | init system and service supervision |
-| [fir-utils](https://github.com/fir-project/fir-utils) | core utilities |
-| [fwm](https://github.com/fir-project/fwm) | window manager for Xorg |
-| [firproject](https://github.com/fir-project/firproject) | meta: roadmap and cross-project issues |
-
-## Principles
-
-- **Free** — run it, study it, share it, change it. Everything ships under
-  GPL-3.0-or-later.
-- **Independent** — built by its own contributors. No company and no parent
-  distribution decides where it goes.
-- **Reliable** — Stable or Rolling is the users choice, rollbacks included.
-
-## Status
-
-Pre-alpha. There is no installable release yet — follow the repositories for
-progress.
-
----
-
-Copyright © 2026 firproject contributors. Free software,
-[GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.en.html).
+### Links
+- [Website](https://firproject.org)
+- [Principles](https://firproject.org/principles)
+- [Contribute](https://firproject.org/contribute)
+- [Repositories](https://github.com/orgs/fir-project/repositories)
