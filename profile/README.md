@@ -1,20 +1,15 @@
-# FIR
+# Fir
 
-**An independent Unix-like system.**
+A small, independent, source-based Linux distribution.
 
-FIR is a small, opinionated operating system built around simple software, declarative configuration and user control.
+Fir focuses on simplicity, user control and straightforward software.
 
-### Principles
-- **Free:** Open-source software under GPL-3.0-or-later.
-- **Independent:** Its own direction, design and development.
-- **Reproducible:** Explicit configuration and build inputs.
-- **Simple:** Small components, straightforward interfaces and minimal abstraction.
+- **Source-based:** Packages are built from shell recipes.
+- **Small:** A curated package tree, one version per package.
+- **Simple:** No dependency resolver, USE flags or configuration language.
+- **OpenRC:** No systemd.
+- **Premade rice:** A configured desktop with readable, editable dotfiles.
 
-### Status
-FIR is currently in pre-alpha. Core components are under development, and there is no installable release yet.
+Fir is currently in early development. Most components are still being built.
 
-### Links
-- [Website](https://firproject.org)
-- [Principles](https://firproject.org/principles)
-- [Contribute](https://firproject.org/contribute)
-- [Repositories](https://github.com/orgs/fir-project/repositories)
+[Website](https://firproject.org) · [Documentation](https://firproject.org/docs.html) · [Packages](https://firproject.org/packages.html) · [News](https://firproject.org/news.html)
